@@ -4,6 +4,7 @@ An ExtendScript for Adobe InDesign that lists the missing links in the active do
 
 - Video: https://youtu.be/2xSNOWfoaIQ
 - Written guide: https://www.linguist-coder.com/2026/03/high-frequency-tasks-worth-automating.html
+- Claude Code on Windows: a free plugin lets Claude run this check on an open document. It also lists modified and inaccessible links, with the page each one is on: https://www.linguist-coder.com/2026/12/claude-indesign-mcp-document-checks.html
 
 ## Install
 
